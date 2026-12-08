@@ -1,4 +1,4 @@
-# Sensor A: PCA-based temperature regression
+ PCA-based temperature regression
 
 Code accompanying the Sensor A principal component regression analysis in
 *15 mK-Level Accuracy in All-Optical NV Diamond Thermometry via Interpretable
