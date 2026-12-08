@@ -5,9 +5,7 @@ Code accompanying the Sensor A principal component regression analysis in
 Deep Learning*.
 
 This package contains only `README.md`, `pca_sensor_A.py`, and `requirements.txt`.
-Experimental data and pretrained models are not included. The analysis uses the
-Sensor A settings supplied by the authors; its original internal data-folder name
-was "Sensor2". This package uses the manuscript name, Sensor A.
+Experimental data and pretrained models are not included. 
 
 ## Method and connection to the paper
 
